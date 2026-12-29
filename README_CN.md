@@ -1,3 +1,5 @@
+> **已归档 / 已迁移**：本仓库内容已合并至统一仓库 [caolonghao/patent-disclosure-skill](https://github.com/caolonghao/patent-disclosure-skill) 的 `skills/ai-copyright/` 目录，支持 Codex、Claude Code、Antigravity 全平台通用。
+
 ---
 AIGC:
   ContentProducer: '001191110102MAD55U9H0F10002'

@@ -1,3 +1,5 @@
+> **Archived / Migrated**: This repository has been merged into [caolonghao/patent-disclosure-skill](https://github.com/caolonghao/patent-disclosure-skill) under `skills/ai-copyright/` with unified cross-platform support for Codex, Claude Code, and Antigravity.
+
 # AI-Copyright-Skill — Codex compatibility edition
 
 > Derived from [jaccen/AI-Copyright-Skill](https://github.com/jaccen/AI-Copyright-Skill). The original MIT license and author credit are preserved. This edition preserves the original workflow, references, search helper interfaces, and template formatting, adding only Codex metadata and an execution/path bridge. See [design notes](docs/design-notes.md) and [review](docs/review.md) for the scope and checks.
